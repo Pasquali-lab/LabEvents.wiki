@@ -11,7 +11,7 @@
 
 1. Send a copy of the article you'll be talking about -- a week in advance -- to all other members of the Journal Club.
 2. Prepare a simple presentation explaining the paper. Highlight what you like and what you diseagree with.
-3. The schedulled day, you will present the paper and we'll have a discussion about it later. Mandatory to ask at least one question!
+3. The scheduled day, you will present the paper and we'll have a discussion about it later. Mandatory to ask at least one question to stimulate the discussion!
 
 
 # Interesting Articles
