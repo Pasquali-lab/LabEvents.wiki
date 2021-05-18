@@ -7,6 +7,12 @@
 | 9th June 2021 10AM  |              |                                                   |       |
 | 23rd June 2021 10AM |              |                                                   |       |
 
+# Guidelines
+
+1. Send a copy of the article you'll be talking about -- a week in advance -- to all other members of the Journal Club.
+2. Prepare a simple presentation explaining the paper. Highlight what you like and what you diseagree with.
+3. The schedulled day, you will present the paper and we'll have a discussion about it later. Mandatory to ask at least one question!
+
 
 # Interesting Articles
 
