@@ -4,7 +4,7 @@
 | Date                | Presenter     | Paper                                             | Links |
 |---------------------|---------------|---------------------------------------------------|-------|
 | 26th May 2021 10AM  | Marc Subirana |                                                   |       |
-| 9th June 2021 10AM  |               |                                                   |       |
+| 9th June 2021 10AM  | Mireia Ramos  |                                                   |       |
 | 23rd June 2021 2PM  |               |                                                   |       |
 
 # Guidelines
