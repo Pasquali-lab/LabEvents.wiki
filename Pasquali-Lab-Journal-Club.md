@@ -10,7 +10,7 @@
 # Guidelines
 
 1. Send a copy of the article you'll be talking about (at least the **Monday before**) to all other members of the Journal Club.
-2. Prepare a simple presentation explaining the paper[^Yes Marc, the **whole** paper.]. Highlight what you like and what you diseagree with.
+2. Prepare a simple presentation explaining the paper<sup>[[1]](#note-for-marc)</sup>. Highlight what you like and what you diseagree with.
 3. The scheduled day, you will present the paper and we'll have a discussion about it later. **Mandatory to ask at least one question** to stimulate the discussion!
 
 
@@ -21,3 +21,10 @@
 
 - Sungalee, S., Liu, Y., Lambuta, R.A. et al. Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci. Nat Genet 53, 650–662 (2021). https://doi.org/10.1038/s41588-021-00842-x
 - Lee, C.A., Abd-Rabbo, D. & Reimand, J. Functional and genetic determinants of mutation rate variability in regulatory elements of cancer genomes. Genome Biol 22, 133 (2021). https://doi.org/10.1186/s13059-021-02318-x
+
+
+********
+
+
+
+<a name="note-for-marc">[1]</a>: Yes Marc, the **whole** paper.
