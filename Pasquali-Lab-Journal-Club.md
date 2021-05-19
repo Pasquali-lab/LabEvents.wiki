@@ -5,7 +5,7 @@
 |---------------------|---------------|---------------------------------------------------|-------|
 | 26th May 2021 10AM  | Marc Subirana |                                                   |       |
 | 9th June 2021 10AM  | Beatriz Pérez |                                                   |       |
-| 23rd June 2021 2PM  | Mireia Ramos  |                                                   |       |
+| 22rd June 2021 10PM  | Mireia Ramos  |                                                   |       |
 
 # Guidelines
 
