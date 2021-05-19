@@ -1,3 +1,9 @@
+# Guidelines
+
+1. Send a copy of the article you'll be talking about (at least the **Monday before**) to all other members of the Journal Club.
+2. Prepare a simple presentation explaining the paper<sup>[[1]](#note-for-marc)</sup>. Highlight what you like and what you diseagree with.
+3. The scheduled day, you will present the paper and we'll have a discussion about it later. **Mandatory to ask at least one question** to stimulate the discussion!
+
 # Schedule
 
 
@@ -6,12 +12,6 @@
 | 26th May 2021 10AM  | Marc Subirana |                                                   |       |
 | 9th June 2021 10AM  | Beatriz Pérez |                                                   |       |
 | 22nd June 2021 10PM  | Mireia Ramos |                                                   |       |
-
-# Guidelines
-
-1. Send a copy of the article you'll be talking about (at least the **Monday before**) to all other members of the Journal Club.
-2. Prepare a simple presentation explaining the paper<sup>[[1]](#note-for-marc)</sup>. Highlight what you like and what you diseagree with.
-3. The scheduled day, you will present the paper and we'll have a discussion about it later. **Mandatory to ask at least one question** to stimulate the discussion!
 
 
 # Interesting Articles
