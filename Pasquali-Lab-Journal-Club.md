@@ -11,7 +11,7 @@
 |---------------------|---------------|---------------------------------------------------|-------|
 | 26th May 2021 10AM  | Marc Subirana |                                                   |       |
 | 9th June 2021 10AM  | Beatriz Pérez |                                                   |       |
-| 22nd June 2021 10PM  | Mireia Ramos |                                                   |       |
+| 22nd June 2021 10AM  | Mireia Ramos |                                                   |       |
 
 
 # Interesting Articles
