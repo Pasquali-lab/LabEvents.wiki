@@ -9,7 +9,7 @@
 
 | Date                | Presenter     | Paper                                             | Links |
 |---------------------|---------------|---------------------------------------------------|-------|
-| 26th May 2021 10AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [article](https://pubmed.ncbi.nlm.nih.gov/33972799/)     |
+| 26th May 2021 11AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [article](https://www.nature.com/articles/s41588-021-00842-x)     |
 | 9th June 2021 10AM  | Beatriz Pérez |                                                   |       |
 | 22nd June 2021 10AM  | Mireia Ramos |                                                   |       |
 
