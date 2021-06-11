@@ -33,6 +33,7 @@
 ## New Methods
 
 - Hua, P., Badat, M., Hanssen, L.L.P. et al. Defining genome architecture at base-pair resolution. Nature (2021). https://doi.org/10.1038/s41586-021-03639-4
+- Wang, X., Xu, J., Zhang, B. et al. Genome-wide detection of enhancer-hijacking events from chromatin interaction data in rearranged genomes. Nat Methods 18, 661–668 (2021). https://doi.org/10.1038/s41592-021-01164-w
 
 ********
 
