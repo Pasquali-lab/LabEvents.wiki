@@ -22,6 +22,10 @@
 - Sungalee, S., Liu, Y., Lambuta, R.A. et al. Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci. Nat Genet 53, 650–662 (2021). https://doi.org/10.1038/s41588-021-00842-x
 - Lee, C.A., Abd-Rabbo, D. & Reimand, J. Functional and genetic determinants of mutation rate variability in regulatory elements of cancer genomes. Genome Biol 22, 133 (2021). https://doi.org/10.1186/s13059-021-02318-x
 
+## Type 1 Diabetes
+
+- Chiou, J., Geusz, R.J., Okino, ML. et al. Interpreting type 1 diabetes risk with genetics and single-cell epigenomics. Nature (2021). https://doi.org/10.1038/s41586-021-03552-w
+
 ## Enhancer-Promoter Interactions
 
 - Oh, S., Shao, J., Mitra, J. et al. Enhancer release and retargeting activates disease-susceptibility genes. Nature (2021). https://doi.org/10.1038/s41586-021-03577-1
