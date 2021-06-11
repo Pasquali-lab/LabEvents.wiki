@@ -9,8 +9,8 @@
 
 | Date                | Presenter     | Paper                                             | Links |
 |---------------------|---------------|---------------------------------------------------|-------|
-| 26th May 2021 11AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [article](https://www.nature.com/articles/s41588-021-00842-x)     |
-| 9th June 2021 10AM  | Beatriz Pérez |                                                   |       |
+| 26th May 2021 11AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [Paper](https://www.nature.com/articles/s41588-021-00842-x)     |
+| 9th June 2021 10AM  | Beatriz Pérez | Modeling Type 1 Diabetes In Vitro Using Human Pluripotent Stem Cells | [Paper](https://www.sciencedirect.com/science/article/pii/S2211124720308755?via%3Dihub) |
 | 22nd June 2021 10AM  | Mireia Ramos |                                                   |       |
 
 
