@@ -26,6 +26,10 @@
 
 - Chiou, J., Geusz, R.J., Okino, ML. et al. Interpreting type 1 diabetes risk with genetics and single-cell epigenomics. Nature (2021). https://doi.org/10.1038/s41586-021-03552-w
 
+## Islet biology
+
+- Wigger, L., Barovic, M., Brunner, AD. et al. Multi-omics profiling of living human pancreatic islet donors reveals heterogeneous beta cell trajectories towards type 2 diabetes. Nat Metab (2021). https://doi.org/10.1038/s42255-021-00420-9
+
 ## Enhancer-Promoter Interactions
 
 - ~~Oh, S., Shao, J., Mitra, J. et al. Enhancer release and retargeting activates disease-susceptibility genes. Nature (2021). https://doi.org/10.1038/s41586-021-03577-1~~
