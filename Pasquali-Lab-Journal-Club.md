@@ -30,11 +30,13 @@
 
 - Wigger, L., Barovic, M., Brunner, AD. et al. Multi-omics profiling of living human pancreatic islet donors reveals heterogeneous beta cell trajectories towards type 2 diabetes. Nat Metab (2021). https://doi.org/10.1038/s42255-021-00420-9
 
-## Enhancer-Promoter Interactions
+## Chromatin, Regulatory Genomics and Enhancer-Promoter Interactions
 
 - ~~Oh, S., Shao, J., Mitra, J. et al. Enhancer release and retargeting activates disease-susceptibility genes. Nature (2021). https://doi.org/10.1038/s41586-021-03577-1~~
 
 - Pachano, T., Sánchez-Gaya, V., Ealo, T. et al. Orphan CpG islands amplify poised enhancer regulatory activity and determine target gene responsiveness. Nat Genet (2021). https://doi.org/10.1038/s41588-021-00888-x
+
+- Crispatzu, G., Rehimi, R., Pachano, T. et al. The chromatin, topological and regulatory properties of pluripotency-associated poised enhancers are conserved in vivo. Nat Commun 12, 4344 (2021). https://doi.org/10.1038/s41467-021-24641-4
 
 ## New Methods
 
