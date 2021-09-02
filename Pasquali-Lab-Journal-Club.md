@@ -10,9 +10,9 @@
 
 | Date                    | Presenter     | Paper                                             | Links | Status |
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
-| 20th October 2021 10AM  | Beatriz Pérez |                                             | [Paper]() |    |
-| 3rd November 2021 10AM  | Mireia Ramos |                                             | [Paper]() |    |
-| 17th November 2021 10AM | Marc Subirana |                                             | [Paper]() |    |
+| 20th October 2021 10AM  | Beatriz Pérez |                                             | [Paper]() | :calendar: |
+| 3rd November 2021 10AM  | Mireia Ramos |                                             | [Paper]() | :calendar: |
+| 17th November 2021 10AM | Marc Subirana |                                             | [Paper]() | :calendar: |
 
 ## 3rd Term 2020-22 
 
