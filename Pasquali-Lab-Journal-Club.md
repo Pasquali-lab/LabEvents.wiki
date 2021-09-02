@@ -8,11 +8,11 @@
 
 ## 1st Term 2021-2022 
 
-| Date                | Presenter     | Paper                                             | Links | Status |
-|---------------------|---------------|---------------------------------------------------|-------|--------|
-| 15th September 2021 10AM  | Marc Subirana |                                             | [Paper]() |    |
-| 13th October 2021 10AM  | Beatriz Pérez   |                                             | [Paper]() |    |
-| 27th October 2021 10AM  | Mireia Ramos    |                                             | [Paper]() |    |
+| Date                    | Presenter     | Paper                                             | Links | Status |
+|-------------------------|---------------|---------------------------------------------------|-------|--------|
+| 20th October 2021 10AM  | Beatriz Pérez |                                             | [Paper]() |    |
+| 3rd November 2021 10AM  | Mireia Ramos |                                             | [Paper]() |    |
+| 17th November 2021 10AM | Marc Subirana |                                             | [Paper]() |    |
 
 ## 3rd Term 2020-22 
 
