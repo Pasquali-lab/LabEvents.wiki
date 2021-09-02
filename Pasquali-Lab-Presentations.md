@@ -2,12 +2,12 @@
 
 ## 1st Term 2021-22
 
-| Date                     | Presenter       |
-|--------------------------|-----------------|
-| 8th September 2021 10AM  | Mireia Ramos    |
-| 22nd September 2021 10AM | Invited Speaker |
-| 20th October 2021 10AM   | Marc Subirana   |
-| 3rd November 2021 10AM   | Beatriz Pérez   |
+| Date                     | Presenter       | Status |
+|--------------------------|-----------------|--------|
+| 8th September 2021 10AM  | Mireia Ramos    |        |
+| 22nd September 2021 10AM | Invited Speaker |        |
+| 20th October 2021 10AM   | Marc Subirana   |        |
+| 3rd November 2021 10AM   | Beatriz Pérez   |        |
 
 
 ## 3rd Term 2020-21
