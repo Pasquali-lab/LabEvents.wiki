@@ -6,12 +6,21 @@
 
 # Schedule
 
+## 2021-2022 1st Term
 
-| Date                | Presenter     | Paper                                             | Links |
-|---------------------|---------------|---------------------------------------------------|-------|
-| 26th May 2021 11AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [Paper](https://www.nature.com/articles/s41588-021-00842-x)     |
-| 9th June 2021 10AM  | Beatriz Pérez | Modeling Type 1 Diabetes In Vitro Using Human Pluripotent Stem Cells | [Paper](https://www.sciencedirect.com/science/article/pii/S2211124720308755?via%3Dihub) |
-| 22nd June 2021 10AM  | Mireia Ramos | Enhancer release and retargeting activates disease-susceptibility genes | [Paper](https://www.nature.com/articles/s41586-021-03577-1) |
+| Date                | Presenter     | Paper                                             | Links | Status |
+|---------------------|---------------|---------------------------------------------------|-------|--------|
+| 15th September 2021 10AM  | Marc Subirana |                                             | [Paper]() |    |
+| 13th October 2021 10AM  | Beatriz Pérez   |                                             | [Paper]() |    |
+| 27th October 2021 10AM  | Mireia Ramos    |                                             | [Paper]() |    |
+
+## 2020-22 3rd Term
+
+| Date                | Presenter     | Paper                                             | Links | Status |
+|---------------------|---------------|---------------------------------------------------|-------|-------|
+| 26th May 2021 11AM  | Marc Subirana |  Histone acetylation dynamics modulates chromatin conformation and allele-specific interactions at oncogenic loci                                            |  [Paper](https://www.nature.com/articles/s41588-021-00842-x)     | :heavy_check_mark: |
+| 9th June 2021 10AM  | Beatriz Pérez | Modeling Type 1 Diabetes In Vitro Using Human Pluripotent Stem Cells | [Paper](https://www.sciencedirect.com/science/article/pii/S2211124720308755?via%3Dihub) | :heavy_check_mark: |
+| 22nd June 2021 10AM  | Mireia Ramos | Enhancer release and retargeting activates disease-susceptibility genes | [Paper](https://www.nature.com/articles/s41586-021-03577-1) | :heavy_check_mark: |
 
 
 # Interesting Articles
