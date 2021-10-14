@@ -4,7 +4,7 @@
 
 | Date                       | Presenter       | Status |
 |----------------------------|-----------------|--------|
-| 15th September 2021 2:30PM | Mireia Ramos    | :calendar: |
+| 15th September 2021 2:30PM | Mireia Ramos    | :heavy_check_mark: |
 | 22nd September 2021 10AM   | Invited Speaker | :calendar: |
 | 27th October 2021 10AM     | Marc Subirana   | :calendar: |
 | 10th November 2021 10AM    | Beatriz Pérez   | :calendar: |
