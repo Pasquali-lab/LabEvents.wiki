@@ -10,8 +10,8 @@
 
 | Date                    | Presenter     | Paper                                             | Links | Status |
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
-| 20th October 2021 10AM  | Beatriz Pérez | Immune-evasive human islet-like organoids ameliorate diabetes | [Paper](https://www.nature.com/articles/s41586-020-2631-z) | :calendar: |
-| 3rd November 2021 10AM  | Mireia Ramos |                                             | [Paper]() | :calendar: |
+| 20th October 2021 10AM  | Beatriz Pérez | Immune-evasive human islet-like organoids ameliorate diabetes | [Paper](https://www.nature.com/articles/s41586-020-2631-z) | :heavy_check_mark: |
+| 3rd November 2021 10AM  | Mireia Ramos | Epigenetic encoding, heritability and plasticity of glioma transcriptional cell states | [Paper](https://www.nature.com/articles/s41588-021-00927-7) | :calendar: |
 | 17th November 2021 10AM | Marc Subirana |                                             | [Paper]() | :calendar: |
 
 ## 3rd Term 2020-22 
