@@ -8,6 +8,7 @@
 | 22nd September 2021 10AM   | Invited Speaker | :heavy_check_mark: |
 | 27th October 2021 10AM     | Marc Subirana   | :calendar: |
 | 10th November 2021 10AM    | Beatriz Pérez   | :calendar: |
+| 24th November 2021 10AM    | Mireia Ramos    |  |
 
 
 ## 3rd Term 2020-21
