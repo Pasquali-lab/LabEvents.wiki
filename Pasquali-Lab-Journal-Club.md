@@ -11,7 +11,7 @@
 | Date                    | Presenter     | Paper                                             | Links | Status |
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
 | 20th October 2021 10AM  | Beatriz Pérez | Immune-evasive human islet-like organoids ameliorate diabetes | [Paper](https://www.nature.com/articles/s41586-020-2631-z) | :heavy_check_mark: |
-| 3rd November 2021 10AM | Marc Subirana |                                             | [Paper]() | :calendar: |
+| 3rd November 2021 10AM | Marc Subirana | Large organized chromatin lysine domains help distinguish primitive from differentiated cell populations | [Paper](https://www.nature.com/articles/s41467-020-20830-9) | :heavy_check_mark: |
 | 17th November 2021 10AM  | Mireia Ramos | Epigenetic encoding, heritability and plasticity of glioma transcriptional cell states | [Paper](https://www.nature.com/articles/s41588-021-00927-7) | :calendar: |
 
 ## 3rd Term 2020-22 
