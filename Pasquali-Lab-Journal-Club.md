@@ -5,6 +5,9 @@
 3. The scheduled day, you will present the paper and we'll have a discussion about it later. **Mandatory to ask at least one question** to stimulate the discussion!
 
 # Schedule
+
+## 2nd Term 2021-2022
+
 | Date                    | Presenter     | Paper                                             | Links | Status |
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
 | 26th January 2022 14:00 | Beatriz Pérez |  |  | :calendar: |
