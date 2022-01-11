@@ -1,13 +1,22 @@
 # Schedule
 
+## 2nd Term 2021-22
+
+| Date                       | Presenter       | Status |
+|----------------------------|-----------------|--------|
+| 16h February 2022 14:00 | Beatriz Pérez    | :calendar: |
+| 2nd March 2022 14:00 | Georgina Fuentes    | :calendar: |
+| 16h March 2022 14:00 | Marc Subirana    | :calendar: |
+| 27th April 2022 14:00 | Ángel Fernández    |  |
+
 ## 1st Term 2021-22
 
 | Date                       | Presenter       | Status |
 |----------------------------|-----------------|--------|
 | 15th September 2021 2:30PM | Mireia Ramos    | :heavy_check_mark: |
 | 22nd September 2021 10AM   | Invited Speaker | :heavy_check_mark: |
-| 27th October 2021 10AM     | Marc Subirana   | :calendar: |
-| 10th November 2021 10AM    | Beatriz Pérez   | :calendar: |
+| 27th October 2021 10AM     | Marc Subirana   | :heavy_check_mark: |
+| 10th November 2021 10AM    | Beatriz Pérez   | :heavy_check_mark: |
 
 
 ## 3rd Term 2020-21
