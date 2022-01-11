@@ -5,6 +5,13 @@
 3. The scheduled day, you will present the paper and we'll have a discussion about it later. **Mandatory to ask at least one question** to stimulate the discussion!
 
 # Schedule
+| Date                    | Presenter     | Paper                                             | Links | Status |
+|-------------------------|---------------|---------------------------------------------------|-------|--------|
+| 26th January 2022 14:00 | Beatriz Pérez |  |  | :calendar: |
+| 9th February 2022 14:00 | Marc Subirana |  |  | :calendar: |
+| 16th February 2022 14:00 | Ángel Fernández |  |  | :calendar: |
+| 23rd February 2022 14:00 | Mireia Ramos |  |  | :calendar: |
+| 9th March 2022 14:00 | Georgina Fuentes |  |  |  |
 
 ## 1st Term 2021-2022 
 
@@ -12,8 +19,8 @@
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
 | 20th October 2021 10AM  | Beatriz Pérez | Immune-evasive human islet-like organoids ameliorate diabetes | [Paper](https://www.nature.com/articles/s41586-020-2631-z) | :heavy_check_mark: |
 | 3rd November 2021 10AM | Marc Subirana | Large organized chromatin lysine domains help distinguish primitive from differentiated cell populations | [Paper](https://www.nature.com/articles/s41467-020-20830-9) | :heavy_check_mark: |
-| 17th November 2021 10AM  | Mireia Ramos | Epigenetic encoding, heritability and plasticity of glioma transcriptional cell states | [Paper](https://www.nature.com/articles/s41588-021-00927-7) | :calendar: |
-| 1st December 2021 14:30 PM  | Georgina Fuentes |  |  | :calendar: |
+| 17th November 2021 10AM  | Mireia Ramos | Epigenetic encoding, heritability and plasticity of glioma transcriptional cell states | [Paper](https://www.nature.com/articles/s41588-021-00927-7) | :heavy_check_mark: |
+| 1st December 2021 14:30 PM  | Georgina Fuentes | Type 1 diabetes risk genes mediate pancreatic beta cell survival in response to proinflammatory cytokines | [Paper](https://www.biorxiv.org/content/10.1101/2021.10.29.466025v1) | :heavy_check_mark: |
 
 ## 3rd Term 2020-22 
 
