@@ -12,9 +12,9 @@
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
 | 26th January 2022 14:00 | Beatriz Pérez |  |  | :calendar: |
 | 9th February 2022 14:00 | Marc Subirana |  |  | :calendar: |
-| 16th February 2022 14:00 | Ángel Fernández |  |  | :calendar: |
-| 23rd February 2022 14:00 | Mireia Ramos |  |  | :calendar: |
-| 9th March 2022 14:00 | Georgina Fuentes |  |  |  |
+| 23rd February 2022 14:00 | Ángel Fernández |  |  | :calendar: |
+| 9th March 2022 14:00 | Mireia Ramos |  |  | :calendar: |
+| 20th April 2022 14:00 | Georgina Fuentes |  |  |  |
 
 ## 1st Term 2021-2022 
 
