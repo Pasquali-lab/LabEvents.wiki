@@ -10,8 +10,8 @@
 
 | Date                    | Presenter     | Paper                                             | Links | Status |
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
-| 26th January 2022 14:00 | Beatriz Pérez |  |  | :calendar: |
-| 9th February 2022 14:00 | Marc Subirana |  |  | :calendar: |
+| 26th January 2022 14:00 | Beatriz Pérez | CRISPR-based genome editing in primary human pancreatic islet cells | [Paper](https://www.nature.com/articles/s41467-021-22651-w) | :heavy_check_mark: |
+| 9th February 2022 14:00 | Marc Subirana | Genome-wide profiling in colorectal cancer identifies PHF19 and TBC1D16 as oncogenic super enhancers | [Paper](https://www.nature.com/articles/s41467-021-26600-5) | :heavy_check_mark: |
 | 23rd February 2022 14:00 | Mireia Ramos |  |  | :calendar: |
 | 9th March 2022 14:00 | Georgina Fuentes |  |  | :calendar: |
 | 20th April 2022 14:00 | Ángel Fernández |  |  |  |
