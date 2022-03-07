@@ -12,7 +12,7 @@
 |-------------------------|---------------|---------------------------------------------------|-------|--------|
 | 26th January 2022 14:00 | Beatriz Pérez | CRISPR-based genome editing in primary human pancreatic islet cells | [Paper](https://www.nature.com/articles/s41467-021-22651-w) | :heavy_check_mark: |
 | 9th February 2022 14:00 | Marc Subirana | Genome-wide profiling in colorectal cancer identifies PHF19 and TBC1D16 as oncogenic super enhancers | [Paper](https://www.nature.com/articles/s41467-021-26600-5) | :heavy_check_mark: |
-| 23rd February 2022 14:00 | Mireia Ramos | Non-coding somatic mutations converge on the PAX8 pathway in ovarian cancer | [Paper](https://doi.org/10.1038/s41467-020-15951-0) | :calendar: |
+| 23rd February 2022 14:00 | Mireia Ramos | Non-coding somatic mutations converge on the PAX8 pathway in ovarian cancer | [Paper](https://doi.org/10.1038/s41467-020-15951-0) | :heavy_check_mark: |
 | 9th March 2022 14:00 | Georgina Fuentes | Interpreting type 1 diabetes risk with genetics and single-cell epigenomics | [Paper](https://www.nature.com/articles/s41586-021-03552-w) | :calendar: |
 | 20th April 2022 14:00 | Ángel Fernández |  |  |  |
 
