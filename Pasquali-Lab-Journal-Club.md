@@ -44,7 +44,9 @@
 
 ## Type 1 Diabetes
 
-- Chiou, J., Geusz, R.J., Okino, ML. et al. Interpreting type 1 diabetes risk with genetics and single-cell epigenomics. Nature (2021). https://doi.org/10.1038/s41586-021-03552-w
+- Emanuele Bosi, Piero Marchetti, Guy A. Rutter, Decio L. Eizirik. The gene signatures of human alpha cells in types 1 and 2 diabetes indicate disease-specific pathways of alpha cell dysfunction. bioRxiv 2022.02.22.481528; doi: https://doi.org/10.1101/2022.02.22.481528
+- Fasolino, M., Schwartz, G.W., Patil, A.R. et al. Single-cell multi-omics analysis of human pancreatic islets reveals novel cellular states in type 1 diabetes. Nat Metab 4, 284–299 (2022). https://doi.org/10.1038/s42255-022-00531-x
+- ~~Chiou, J., Geusz, R.J., Okino, ML. et al. Interpreting type 1 diabetes risk with genetics and single-cell epigenomics. Nature (2021). https://doi.org/10.1038/s41586-021-03552-w~~
 
 ## Islet biology
 
