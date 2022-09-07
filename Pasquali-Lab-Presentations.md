@@ -5,10 +5,9 @@
 | Date                       | Presenter       | Status |
 |----------------------------|-----------------|--------|
 | 2nd February 2022 14:00 | Mireia Ramos    | :heavy_check_mark: |
-| 17h February 2022 14:00 | Ángel Fernández    | :calendar: |
-| 2nd March 2022 14:00 |  Beatriz Pérez   | :calendar: |
-| 16h March 2022 14:00 | Marc Subirana    | :calendar: |
-| 27th April 2022 14:00 | Georgina Fuentes    |  |
+| 17h February 2022 14:00 | Ángel Fernández    | :heavy_check_mark: |
+| 2nd March 2022 14:00 |  Beatriz Pérez   | :heavy_check_mark: |
+| 16h March 2022 14:00 | Marc Subirana    | :heavy_check_mark: |
 
 ## 1st Term 2021-22
 
